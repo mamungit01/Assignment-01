@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    width: 100%;
+    max-width: 1600px;
+}
+.nav-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 24px 0px 24px 0px;
+    /* border: 1px solid red; */
+}
+.nav-bar .logo {
+    width: 139px;
+    height: 60px;
+}
+.anchor ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+.anchor ul a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500px;
+    color: #000000;
+}
+.btn {
+    font-size: 16px;
+    font-weight: 600px;
+    padding: 12px 16px 12px 16px;
+    color: #ffffff;
+    background-color: #469165;
+    border: none;
+    border-radius: 4px;
+}
+.banner {
+    position: relative;
+}
+.banner-content {
+    position: absolute;
+    padding-top: 116px;
+}
+.banner img {
+    width: 100%;
+    max-width: 1600px;
+    display: block;
+}
+.banner-conteiner {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.banner-content h4 {
+    display: inline-block;
+    /* width: 229px; */
+    font-size: 16px;
+    font-weight: 500px;
+    padding: 8px 12px 8px 34px;
+    color: #469165;
+    background-color: #ffffff;
+    border-radius: 1000px;
+    margin-bottom: 16px;
+}
+
+.banner-content h1 {
+    font-size: 72px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+.green {
+    color: #30b868;
+}
+.banner-content p {
+    font-size: 18px;
+    font-weight: 400px;
+    color: #ffffff;
+    line-height: 35px;
+    margin-bottom: 32px;
+}
+.visit button {
+    font-size: 16px;
+    font-weight: 600px;
+    padding: 12px 46px 12px 16px;
+    color: #ffffff;
+    background-color: #469165;
+    border: none;
+    border-radius: 4px;
+}
+.visit .works {
+    font-size: 16px;
+    font-weight: 600px;
+    padding: 11px 16px 11px 46px;
+    color: #ffffff;
+    background: none;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    margin-left: 8px;
+}
+.menu {
+    display: none;
+}
+@media screen and (max-width: 576px) {
+    .anchor ul {
+        display: none;
+    }
+    .nav-bar button {
+        display: none;
+    }
+    .menu {
+        display: block;
+    }
+    .nav-bar {
+        background-color: #96ab96;
+        height: 60px;
+    }
+    .banner-content {
+        position: absolute;
+        padding-top: 20px;
+    }
+    .banner-content h4 {
+        display: inline-block;
+        font-size: 8px;
+        font-weight: 400px;
+        padding: 3px 10px 5px 10px;
+        color: #469165;
+        background-color: #ffffff;
+        border-radius: 1000px;
+        margin-bottom: 8px;
+    }
+    .banner-content h1 {
+        font-size: 20px;
+        font-weight: 400;
+        color: #ffffff;
+        margin-bottom: 4px;
+    }
+    .banner-content p {
+        font-size: 5px;
+        font-weight: 400px;
+        color: #ffffff;
+        line-height: 10px;
+        margin-bottom: 5px;
+    }
+    .visit button {
+        font-size: 8px;
+        font-weight: 400px;
+        padding: 10px 25px 10px 10px;
+        color: #ffffff;
+        background-color: #469165;
+        border: none;
+        border-radius: 4px;
+    }
+    .visit .works {
+        font-size: 8px;
+        font-weight: 400px;
+        padding: 8px 10px 8px 25px;
+        color: #ffffff;
+        background: none;
+        border: 2px solid #ffffff;
+        border-radius: 4px;
+        margin-left: 8px;
+    }
+}
