@@ -123,7 +123,7 @@ body {
     }
     .banner-content {
         position: absolute;
-        padding-top: 20px;
+        padding-top: 15px;
     }
     .banner-content h4 {
         display: inline-block;
@@ -133,20 +133,21 @@ body {
         color: #469165;
         background-color: #ffffff;
         border-radius: 1000px;
-        margin-bottom: 8px;
+        margin-bottom: 7px;
     }
     .banner-content h1 {
         font-size: 20px;
         font-weight: 400;
         color: #ffffff;
+        line-height: 25px;
         margin-bottom: 4px;
     }
     .banner-content p {
         font-size: 5px;
         font-weight: 400px;
         color: #ffffff;
-        line-height: 10px;
-        margin-bottom: 5px;
+        line-height: 8px;
+        margin-bottom: 7px;
     }
     .visit button {
         font-size: 8px;
@@ -155,7 +156,7 @@ body {
         color: #ffffff;
         background-color: #469165;
         border: none;
-        border-radius: 4px;
+        border-radius:4px;
     }
     .visit .works {
         font-size: 8px;
